@@ -1,4 +1,4 @@
-Drongo's Map Population
+# Drongo's Map Population
 for Arma 3
 v0.742
 
@@ -11,7 +11,7 @@ Support me on Patreon: https://www.patreon.com/DrongoMods
 REQUIREMENTS
 Arma 3
 
-OVERVIEW
+## OVERVIEW
 Quickly and easily populate an entire map with any faction, no scripting required
 Spawns patrols, garrisons, vehicles, air units, ships, occupied towns, HVTs, civilians, IEDs, VBIEDs, suicide bombers, SAM sites, abandoned vehicles, caches and loot
 Mission generator (Kill, Recon, Destroy Squad, Destroy Vehicles, Clear, SEAD, Rescue, Interdict, Demo, Destroy Ships, Destroy Aircraft, Deliver, Clear Mines, Meet Leader, Find Cache)
