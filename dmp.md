@@ -12,25 +12,25 @@ REQUIREMENTS
 Arma 3
 
 ## OVERVIEW
-Quickly and easily populate an entire map with any faction, no scripting required
-Spawns patrols, garrisons, vehicles, air units, ships, occupied towns, HVTs, civilians, IEDs, VBIEDs, suicide bombers, SAM sites, abandoned vehicles, caches and loot
-Mission generator (Kill, Recon, Destroy Squad, Destroy Vehicles, Clear, SEAD, Rescue, Interdict, Demo, Destroy Ships, Destroy Aircraft, Deliver, Clear Mines, Meet Leader, Find Cache)
-Semi-persistent dynamic campaign (insurgency/COIN theme)
-Semi-persistent dynamic campaign (frontline combat theme)
-Place and play mission modules (go here, kill this, demo this building, defend here, clear this area, extract, hack, rescue, interact, destroy convoy, deliver)
-HVT hunt open-world mission
-Optional stealth gameplay
-Tweak most settings through modules
-Any mod, any map
-Easy setup
-WIP RPG system with XP, levels, skills and survival aspects (food, weather, exposure, poison, infection, etc)
-Optional modules for skill, knockdown, infoshare, random time/weather and more
-Civilian/POW interaction
-Morale system with surrender and panic
-HETMAN - Artificial Leader [NR6 Edition] support
-Persistent tasks
+* Quickly and easily populate an entire map with any faction, no scripting required
+* Spawns patrols, garrisons, vehicles, air units, ships, occupied towns, HVTs, civilians, IEDs, VBIEDs, suicide bombers, SAM sites, abandoned vehicles, caches and loot
+* Mission generator (Kill, Recon, Destroy Squad, Destroy Vehicles, Clear, SEAD, Rescue, Interdict, Demo, Destroy Ships, Destroy Aircraft, Deliver, Clear Mines, Meet Leader, Find Cache)
+* Semi-persistent dynamic campaign (insurgency/COIN theme)
+* Semi-persistent dynamic campaign (frontline combat theme)
+* Place and play mission modules (go here, kill this, demo this building, defend here, clear this area, extract, hack, rescue, interact, destroy convoy, deliver)
+* HVT hunt open-world mission
+* Optional stealth gameplay
+* Tweak most settings through modules
+* Any mod, any map
+* Easy setup
+* WIP RPG system with XP, levels, skills and survival aspects (food, weather, exposure, poison, infection, etc)
+* Optional modules for skill, knockdown, infoshare, random time/weather and more
+* Civilian/POW interaction
+* Morale system with surrender and panic
+* HETMAN - Artificial Leader [NR6 Edition] support
+* Persistent tasks
 
-There are demo missions in the mod folder.
+
 
 
 BASIC USE
@@ -46,10 +46,10 @@ Note: It is a good idea to right click on all placed units, go to Attributes > S
 
 For more control about which classNames are used, set the rank of units according to this list:
 
-COLONEL:	Leaders/HVTs
-MAJOR:		Pilots
-CAPTAIN:	Vehicle crew
-SERGEANT:	Squad leader
+* COLONEL:	Leaders/HVTs
+* MAJOR:		Pilots
+* CAPTAIN:	Vehicle crew
+* SERGEANT:	Squad leader
 
 Units with "pilot" or "helicrew" in their classname will be added to pilots
 Units with "crew" in their classname will be added to vehicle crew
