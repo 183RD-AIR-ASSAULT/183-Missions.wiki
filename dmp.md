@@ -56,21 +56,21 @@ Units with "crew" in their classname will be added to vehicle crew
 Units with "iconmanleader" as their icon will be squad leaders
 
 
-VIRTUAL FACTION
+### VIRTUAL FACTION
 This module delays spawning each group of a faction until a player or enemy is close enough. After defining a faction, place a [POP] Virtual faction module. The faction name must be the same in both modules. Distance by vehicle type, the delay before checking proximity and players only/all units can be set in the module.
 
 Note that Virtual Faction groups will not be available for mission generation. To solve this problem, consider making a "bare bones" copy of the faction with just enough units present to be used as mission objectives.
 
 
-FACTION AO
+### FACTION AO
 Each faction can have its own sub-AO within the primary AO. Place a "Faction AO" module and enter the faction name as it appears in the "Define Faction" module. Groups from that faction will only spawn within that AO. Note that Air, UAV and Long Patrol groups will patrol the entire AO, not just the Faction AO.
 
 
-DELAYING STARTUP
+### DELAYING STARTUP
 The Core module has options to delay spawning by X seconds or until dmpWaitForGo=FALSE is set on the server (use dmpWaitForGo=FALSE;publicVariable"dmpWaitForGo").
 
 
-EDITING
+### EDITING
 Each unit will have text variables called dmpFaction and dmpAItype which can be checked by getVariable. For example
 
 systemChat format["%1",(_unit getVariable"dmpAItype")];
@@ -80,25 +80,25 @@ or more robustly:
 if!(isNil{_unit getVariable"dmpAItype"})then{systemChat format["%1",(_unit getVariable"dmpAItype")]};
 
 
-INTERACT KEY
+### INTERACT KEY
 In "HVT Hunt" missions, players can use their interact key to interrogate civilians and civilian leaders. The key is user action 10 and can be bound under Options > Controls > Custom Controls.
 
 
-CUSTOM SCRIPTS
+### CUSTOM SCRIPTS
 Men and units can have a custom script which is executed on each unit shortly after it is spawned using execVM. This happens at the mission level. For example, if you have a folder called MyScripts in your mission folder and an sqf file called EditMan.sqf, you would put this in the module script field:
 
-MyScripts\EditMan.sqf
+`MyScripts\EditMan.sqf`
 
 Do not use quotes: "MyScripts\EditMan.sqf" will not work.
 
 The file might contain something like this:
 
-private["_man"];
-_man=_this;
-// Execute code here
+`private["_man"];`
+`_man=_this;`
+`// Execute code here`
 
 
-CIVILIAN MODULE
+### CIVILIAN MODULE
 Air, vehicle, compound and leader groups will be spawned at mission start. Pedestrians are dynamically spawned in buildings around players. Like the Define Faction module, units and vehicles within 200m of the module will be spawned. If no such units are placed, vanilla civilian men and vehicles will spawn. Men that are set to rank Colonel will be used as civilian leaders.
 
 The chance of civilians staying inside or wandering outside can be set in the module. There are seperate values for day and night (as determined by BIS_fnc_sunriseSunsetTime). Ambient civilian vehicles can also be varied by day and night.
