@@ -133,33 +133,33 @@ There are regular crates and military crates. Military crates will only be spawn
 
 To load a custom loot table from script, enter the name of the script in the "Script" field of the Loot module. Enter the desired classnames into the arrays below.
 
-// General
-dmpGearFood=[];
-dmpGearMedical=[];
-dmpGearItems=[];
-dmpGearWeapons=[];
-dmpGearAttachments=[];
-dmpGearUniforms=[];
-dmpGearVests=[];
-dmpGearHeadgear=[];
-dmpGearPacks=[];
-dmpGearGoggles=[];
-dmpGearMagazines=[];
-// Military
-dmpGearFoodM=[];
-dmpGearMedicalM=[];
-dmpGearItemsM=[];
-dmpGearWeaponsM=[];
-dmpGearAttachmentsM=[];
-dmpGearUniformsM=[];
-dmpGearVestsM=[];
-dmpGearHeadgearM=[];
-dmpGearPacksM=[];
-dmpGearGogglesM=[];
-dmpGearMagazinesM=[];
-// Both
-dmpGearGrenades=[];
-dmpGearExplosives=[];
+`// General`
+`dmpGearFood=[];`
+`dmpGearMedical=[];`
+`dmpGearItems=[];`
+`dmpGearWeapons=[];`
+`dmpGearAttachments=[];`
+`dmpGearUniforms=[];`
+`dmpGearVests=[];`
+`dmpGearHeadgear=[];`
+`dmpGearPacks=[];`
+`dmpGearGoggles=[];`
+`dmpGearMagazines=[];`
+`// Military`
+`dmpGearFoodM=[];`
+`dmpGearMedicalM=[];`
+`dmpGearItemsM=[];`
+`dmpGearWeaponsM=[];`
+`dmpGearAttachmentsM=[];`
+`dmpGearUniformsM=[];`
+`dmpGearVestsM=[];`
+`dmpGearHeadgearM=[];`
+`dmpGearPacksM=[];`
+`dmpGearGogglesM=[];`
+`dmpGearMagazinesM=[];`
+`// Both`
+`dmpGearGrenades=[];`
+`dmpGearExplosives=[];`
 
 
 MISSION GENERATOR
