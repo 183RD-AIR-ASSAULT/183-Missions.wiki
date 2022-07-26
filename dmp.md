@@ -73,11 +73,11 @@ The Core module has options to delay spawning by X seconds or until dmpWaitForGo
 ### EDITING
 Each unit will have text variables called dmpFaction and dmpAItype which can be checked by getVariable. For example
 
-systemChat format["%1",(_unit getVariable"dmpAItype")];
+`systemChat format["%1",(_unit getVariable"dmpAItype")];`
 
 or more robustly:
 
-if!(isNil{_unit getVariable"dmpAItype"})then{systemChat format["%1",(_unit getVariable"dmpAItype")]};
+`if!(isNil{_unit getVariable"dmpAItype"})then{systemChat format["%1",(_unit getVariable"dmpAItype")]};`
 
 
 ### INTERACT KEY
@@ -93,9 +93,9 @@ Do not use quotes: "MyScripts\EditMan.sqf" will not work.
 
 The file might contain something like this:
 
-`private["_man"];`
-`_man=_this;`
-`// Execute code here`
+`private["_man"];
+_man=_this;
+// Execute code here`
 
 
 ### CIVILIAN MODULE
@@ -133,33 +133,33 @@ There are regular crates and military crates. Military crates will only be spawn
 
 To load a custom loot table from script, enter the name of the script in the "Script" field of the Loot module. Enter the desired classnames into the arrays below.
 
-`// General`
-`dmpGearFood=[];`
-`dmpGearMedical=[];`
-`dmpGearItems=[];`
-`dmpGearWeapons=[];`
-`dmpGearAttachments=[];`
-`dmpGearUniforms=[];`
-`dmpGearVests=[];`
-`dmpGearHeadgear=[];`
-`dmpGearPacks=[];`
-`dmpGearGoggles=[];`
-`dmpGearMagazines=[];`
-`// Military`
-`dmpGearFoodM=[];`
-`dmpGearMedicalM=[];`
-`dmpGearItemsM=[];`
-`dmpGearWeaponsM=[];`
-`dmpGearAttachmentsM=[];`
-`dmpGearUniformsM=[];`
-`dmpGearVestsM=[];`
-`dmpGearHeadgearM=[];`
-`dmpGearPacksM=[];`
-`dmpGearGogglesM=[];`
-`dmpGearMagazinesM=[];`
-`// Both`
-`dmpGearGrenades=[];`
-`dmpGearExplosives=[];`
+``// General
+dmpGearFood=[];
+dmpGearMedical=[];
+dmpGearItems=[];
+dmpGearWeapons=[];
+dmpGearAttachments=[];
+dmpGearUniforms=[];
+dmpGearVests=[];
+dmpGearHeadgear=[];
+dmpGearPacks=[];
+dmpGearGoggles=[];
+dmpGearMagazines=[];
+// Military
+dmpGearFoodM=[];
+dmpGearMedicalM=[];
+dmpGearItemsM=[];
+dmpGearWeaponsM=[];
+dmpGearAttachmentsM=[];
+dmpGearUniformsM=[];
+dmpGearVestsM=[];
+dmpGearHeadgearM=[];
+dmpGearPacksM=[];
+dmpGearGogglesM=[];
+dmpGearMagazinesM=[];
+// Both
+dmpGearGrenades=[];
+dmpGearExplosives=[];``
 
 
 MISSION GENERATOR
